@@ -1,0 +1,238 @@
+{
+  "platforms": ["facebook.com","reddit.com","x.com","twitter.com","linkedin.com","indiehackers.com","nextdoor.com"],
+  "locales": ["", "uk", "london", "manchester", "birmingham", "glasgow"],
+  "intent_includes": ["looking for","need","seeking","want to hire","hiring","dev needed","can someone","recommend","any recommendations","available?","quotes","how much","budget"],
+  "intent_excludes": ["portfolio","my agency","our agency","we offer","services starting","hire me","available for work","looking for clients","dm me for rates","commission open"],
+  "packs": {
+    "home_trades": {
+      "plumbers": [
+        "bathroom installation","boiler replacement","boiler repair","boiler service","tap installation","leaking pipe repair","burst pipe emergency","central heating repair","radiator installation","radiator not heating","power flushing","gas safety certificate","combi boiler install","unvented cylinder","water heater repair","blocked drain","blocked toilet","shower installation","underfloor heating","leak detection","outdoor tap install","emergency plumber"
+      ],
+      "electricians": [
+        "house rewiring","socket installation","fuse box upgrade","consumer unit replacement","eicr inspection","landlord electrical certificate","ev charger install","lighting installation","led lighting upgrade","garden lighting","security lighting","extractor fan install","pat testing","emergency electrician","smoke alarm install","cctv install"
+      ],
+      "locksmiths": [
+        "locked out","emergency locksmith","lock change","upvc door repair","window lock repair","broken key extraction","burglary repair","smart lock install","garage door lock","safe opening","boarding up service"
+      ],
+      "roofers": [
+        "roof leak repair","flat roof repair","new roof installation","slate roof repair","tile roof repair","gutter cleaning","gutter replacement","fascia and soffit","chimney repair","leadwork","roof inspection","skylight installation","emergency roofer"
+      ],
+      "builders_contractors": [
+        "house extension","loft conversion","garage conversion","kitchen installation","bathroom renovation","bricklaying","plastering","drywall repair","driveway paving","patio laying","decking installation","fencing install","structural wall removal","rsj installation","rendering"
+      ],
+      "painters_decorators": [
+        "interior painting","exterior painting","wallpaper hanging","plaster repair","feature wall","spray painting","woodwork painting","fence painting"
+      ],
+      "handymen": [
+        "tv mounting","flat pack assembly","small repairs","blind fitting","curtain pole fitting","picture hanging","door planing","silicone reseal","cat flap install"
+      ],
+      "gardeners_landscapers": [
+        "lawn mowing","hedge trimming","garden clearance","landscape design","turfing","fence installation","decking","patio install","pressure washing","planting service"
+      ],
+      "tree_surgeons": [
+        "tree removal","stump grinding","stump removal","crown reduction","tree pruning","emergency tree work","hedge reduction"
+      ],
+      "cleaners": [
+        "domestic cleaning","end of tenancy clean","deep clean","oven cleaning","carpet cleaning","window cleaning","after builders clean","airbnb turnaround","upholstery cleaning"
+      ],
+      "pest_control": [
+        "wasp nest removal","rat control","mouse control","bed bug treatment","cockroach treatment","flea treatment","moth treatment","bird proofing"
+      ],
+      "hvac_heating_cooling": [
+        "boiler service","heat pump install","air conditioning install","ac repair","ac service","thermostat install","ventilation clean","duct cleaning","central heating install"
+      ],
+      "movers": [
+        "house removals","man and van","office move","single item delivery","furniture removal","packing service","piano move","student move"
+      ],
+      "tilers_flooring": [
+        "tile installation","grout repair","regrouting","laminate flooring install","vinyl flooring fit","hardwood floor sanding","carpet fitting","floor leveling"
+      ],
+      "glaziers_windows_doors": [
+        "double glazing repair","window replacement","misted unit replacement","upvc windows","composite door fitting","bifold doors install","cat flap in glass"
+      ],
+      "appliance_repair": [
+        "washing machine repair","dishwasher repair","fridge freezer repair","oven repair","tumble dryer repair","hob repair","extractor hood repair"
+      ]
+    },
+    "weddings_events": {
+      "wedding_photographers": [
+        "wedding photographer","elopement photographer","micro wedding photographer","engagement shoot","bridal prep photos","second shooter","all day coverage","destination wedding photographer","availability on"
+      ],
+      "wedding_videographers": [
+        "wedding videographer","cinematic wedding video","highlight film","ceremony live stream","same day edit","drone wedding video"
+      ],
+      "planners_coordinators": [
+        "wedding planner","on the day coordinator","partial planning","full wedding planning","budget wedding planning","supplier sourcing"
+      ],
+      "caterers_cakes": [
+        "wedding caterer","wedding cake maker","dessert table","canapes","vegan wedding catering","tasting menu"
+      ],
+      "florists_decor": [
+        "wedding florist","bridal bouquet","buttonholes","table centerpieces","venue decor","flower arch","dried flowers wedding"
+      ],
+      "music_entertainment": [
+        "wedding dj","live band wedding","string quartet","singer for wedding","saxophonist","ceremony music","first dance band"
+      ],
+      "beauty_hair": [
+        "bridal makeup artist","bridal hair stylist","trial hair and makeup","bridesmaid makeup","Asian bridal makeup","male grooming wedding"
+      ],
+      "hire_lighting_transport": [
+        "marquee hire","chair and table hire","lighting hire","dance floor hire","photo booth hire","wedding car hire","vintage car wedding"
+      ]
+    },
+    "pets_animals": {
+      "dog_walkers": [
+        "daily dog walking","puppy visits","group dog walk","solo dog walk","weekend dog walker","holiday cover dog walker"
+      ],
+      "pet_sitters_boarding": [
+        "pet sitting","cat sitting","dog boarding","house sitting for pets","small animal boarding","holiday pet care"
+      ],
+      "groomers": [
+        "dog grooming","puppy groom","deshedding","nail clipping dog","cat grooming","mobile dog groomer","spa grooming"
+      ],
+      "trainers_behaviour": [
+        "dog training","puppy training","reactive dog training","recall training","obedience classes","1 to 1 dog training","behaviourist"
+      ],
+      "equine_services": [
+        "farrier","equine dentist","horse transport","livery yard","riding instructor","saddle fitter"
+      ],
+      "vets": [
+        "emergency vet recommendation","out of hours vet","low cost vet","spay neuter clinic","vaccination clinic"
+      ]
+    },
+    "health_beauty_wellness": {
+      "personal_trainers": [
+        "personal trainer","pt sessions","online coaching","weight loss coach","strength coach","boxing coach","prenatal fitness"
+      ],
+      "nutritionists_dieticians": [
+        "nutritionist","meal plans","diet plan","sports nutritionist","weight management","gut health nutritionist"
+      ],
+      "hair_beauty": [
+        "hairdresser","barber","balayage","colour correction","keratin treatment","makeup artist","nail technician","lash extensions","brow lamination","mobile hairdresser"
+      ],
+      "massage_therapy": [
+        "massage therapist","deep tissue massage","sports massage","thai massage","pregnancy massage","mobile massage"
+      ],
+      "tattoo_piercing": [
+        "tattoo artist","fine line tattoo","cover up tattoo","piercing studio","ear piercing","nose piercing"
+      ],
+      "yoga_pilates": [
+        "yoga instructor","private yoga class","prenatal yoga","pilates instructor","reformer pilates","yoga for beginners"
+      ],
+      "coaching_counselling": [
+        "life coach","career coach","mindset coach","anxiety counsellor","cbt therapist","relationship counselling"
+      ]
+    },
+    "creative_media": {
+      "photographers": [
+        "family photographer","newborn photographer","maternity shoot","branding photographer","headshots","product photography","event photographer","property photography","airbnb photography"
+      ],
+      "videographers": [
+        "promo video","event videographer","social media video","youtube editor","product video","drone videography","reels editor"
+      ],
+      "design_branding": [
+        "graphic designer","logo designer","brand identity","rebrand","brand guidelines","packaging design","presentation design"
+      ],
+      "social_media": [
+        "social media manager","content calendar","community manager","instagram manager","tiktok content","ugc creator","caption writing"
+      ],
+      "copy_content": [
+        "copywriter","website copy","landing page copy","blog writer","email copywriting","sales page copy"
+      ],
+      "illustration_animation": [
+        "illustrator","custom illustration","2d animation","explainer animation","motion graphics","storyboard artist","character design"
+      ]
+    },
+    "digital_business_services": {
+      "web_dev": [
+        "web developer","wordpress developer","shopify developer","bug fix website","website maintenance","speed optimization","core web vitals fix","site migration","figma to web","api integration","booking system website"
+      ],
+      "web_design": [
+        "web designer","landing page design","website redesign","ux designer","squarespace designer","webflow designer","brand website design"
+      ],
+      "seo": [
+        "seo consultant","local seo","technical seo audit","link building","keyword research","site audit","content strategy","gmb optimization","map pack ranking"
+      ],
+      "ppc_ads": [
+        "google ads setup","adwords management","ppc manager","facebook ads manager","instagram ads","tiktok ads","remarketing setup","shopping ads","roas improvement"
+      ],
+      "ecommerce": [
+        "shopify setup","woocommerce setup","product upload","payment gateway setup","inventory sync","email flows klaviyo","upsell funnel"
+      ],
+      "funnels": [
+        "clickfunnels setup","leadpages landing page","sales funnel build","opt in funnel","tripwire funnel","thank you page"
+      ],
+      "crm_automations": [
+        "zapier setup","make.com scenario","crm automation","hubspot setup","zoho crm","pipedrive automation","calendar booking automation","whatsapp automation"
+      ],
+      "it_support_va_bookkeeping": [
+        "it support","helpdesk setup","msp support","virtual assistant","bookkeeper","xero bookkeeping","quickbooks bookkeeping","vat return help","self assessment help"
+      ],
+      "coaching_consulting": [
+        "business coach","growth consultant","pricing strategy","go to market","sales process consultant","operations consultant"
+      ]
+    },
+    "property_real_estate": {
+      "agents_managers": [
+        "estate agent recommendation","property valuation","tenant find service","property management","letting agent","rent collection","inventory clerk"
+      ],
+      "airbnb_shortlet": [
+        "airbnb cohost","short let management","airbnb cleaner","turnaround clean","linen service","airbnb photographer","listing optimization"
+      ],
+      "staging_surveys_certificates": [
+        "home staging","property staging","rics survey","homebuyer report","snagging survey","epc certificate","energy assessor","gas safety certificate rentals","eicr for landlords"
+      ],
+      "mortgage_finance": [
+        "mortgage broker","remortgage advice","buy to let mortgage","first time buyer broker","bridging loan broker"
+      ]
+    },
+    "lifestyle_leisure": {
+      "entertainers": [
+        "kids party entertainer","balloon artist","face painter","magician hire","clown for party","photo booth hire","bouncy castle hire"
+      ],
+      "music_events": [
+        "dj for party","live band hire","wedding singer","acoustic duo","sound engineer","pa hire","lighting hire event"
+      ],
+      "travel_transport": [
+        "private tour guide","airport transfer","minibus hire","chauffeur service","wedding car hire","coach hire","driver for the day"
+      ],
+      "sports_coaching": [
+        "football coach","tennis coach","golf lessons","swimming lessons","personal football training","kids sports coach"
+      ],
+      "catering_private": [
+        "private chef","home catering","bbq catering","canape catering","buffet catering","vegan catering"
+      ]
+    },
+    "education_tutoring": {
+      "academic_tutors": [
+        "gcse maths tutor","gcse english tutor","a level chemistry tutor","physics tutor","11 plus tutor","ks2 tutor","home school tutor","online tutor"
+      ],
+      "music_teachers": [
+        "piano lessons","guitar lessons","violin teacher","singing lessons","drum lessons","music theory tutor"
+      ],
+      "coding_language": [
+        "python tutor","coding tutor for kids","web dev tutor","java tutor","ielts tutor","english as a second language","spanish tutor","french tutor"
+      ],
+      "driving": [
+        "driving lessons","intensive driving course","manual driving instructor","automatic driving instructor","mock test driving"
+      ]
+    },
+    "specialist_professional": {
+      "legal": [
+        "conveyancing solicitor","family law solicitor","will writing","power of attorney","employment lawyer","commercial lease solicitor","no win no fee consultation"
+      ],
+      "immigration": [
+        "immigration consultant","spouse visa help","skilled worker visa","student visa advice","indefinite leave to remain help","citizenship application help"
+      ],
+      "therapy_counselling": [
+        "cbt therapist","anxiety therapist","couples counselling","child therapist","online counselling","adhd assessment private","autism assessment private"
+      ],
+      "cv_career": [
+        "cv writer","resume rewrite","linkedin profile writer","interview coaching","cover letter writer"
+      ],
+      "translation": [
+        "certified translation","sworn translator","official document translation","birth certificate translation","notarized translation"
+      ]
+    }
+  }
+}
